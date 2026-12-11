@@ -23,8 +23,8 @@ PHP · Laravel · Vue · Inertia · Tailwind CSS · Angular · Ionic · Capacito
 
 ## Proyectos
 
-- [Angular_hospitales](https://github.com/CharlyPGdevmx/Angular_hospitales) — Aplicación web en Angular y TypeScript.
-- [app](https://github.com/CharlyPGdevmx/app) — Aplicación móvil en Swift.
+- [gestion-hospitalaria-angular](https://github.com/CharlyPGdevmx/gestion-hospitalaria-angular) — Aplicación web en Angular y TypeScript para gestión de hospitales.
+- [mesafacil-ios](https://github.com/CharlyPGdevmx/mesafacil-ios) — Aplicación móvil en Swift para pedidos: carrito, checkout y órdenes.
 - Proyectos privados en Laravel + Vue y en Ionic + Angular, en preparación para mostrarse como portafolio.
 
 ## Contacto
